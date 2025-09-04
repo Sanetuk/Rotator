@@ -1,0 +1,20 @@
+# Python virtual environment
+venv/
+*.venv
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# User-uploaded files in the source directory
+# Keep the directory itself, but ignore its contents.
+source/*
+!source/.gitkeep
+
+# Generated output files in the output directory
+# Keep the directory itself, but ignore its contents.
+output/*
+!output/.gitkeep
